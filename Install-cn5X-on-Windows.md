@@ -1,4 +1,3 @@
-# Install cn5X on Windows
 1. Install last updated version of Python from python.org  
 (don't forget to add python in your PATH, and .py file association that are install options)
 2. Use the pip command to install dependency : in Windows command prompt, type :
