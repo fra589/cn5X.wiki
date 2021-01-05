@@ -7,7 +7,7 @@
 
 -------
 
-1. Installer la dernière version à jour de Python à partir de Python.org,  
+1. Installer la dernière version à jour de Python à partir de python.org,  
 (Ne pas oublier d'ajouter Python au PATH et d'associer l'extension de fichier ".py", ce sont des options lors de l'installation)  
 2. Ouvrir une invite de commande Windows et taper :  
 `pip install pyqt5`  
